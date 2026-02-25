@@ -44,3 +44,6 @@ next-env.d.ts
 
 # backend dependencies
 backend/node_modules/
+
+# local deployment helper (do not publish)
+deploy.sh
